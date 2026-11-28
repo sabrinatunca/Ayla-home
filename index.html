@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ayla Home – Mobilier et aménagements intérieurs sur mesure</title>
+<meta name="description" content="Ayla Home conçoit cuisines, dressings, bibliothèques et mobilier sur mesure, pensés autour de votre espace et de votre quotidien. Demandez votre projet.">
+<meta property="og:title" content="Ayla Home – Mobilier sur mesure">
+<meta property="og:description" content="Votre intérieur, imaginé à votre mesure.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Ayla Home","description":"Mobilier et aménagements intérieurs sur mesure en France","areaServed":"FR","sameAs":["https://www.instagram.com/ayla_home_fr"]}</script>
+<style>
+:root{--sable:#E6DCCB;--os:#F7F4EE;--taupe:#8B7D6F;--noyer:#5A3E2B;--bois:#B58B5E;--noir:#1C1A18;--txt:#2B2723;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:Inter,system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--os:#1F1C19;--sable:#2A2521;--txt:#EDE6DA;--taupe:#B2A494;--noir:#F2ECE1}}
+:root[data-theme=light]{--os:#F7F4EE;--sable:#E6DCCB;--txt:#2B2723;--taupe:#8B7D6F;--noir:#1C1A18}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--os);color:var(--txt);font:400 17px/1.7 var(--sans);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;margin:0 0 .5em;color:var(--noir)}
+h1{font-size:clamp(2.6rem,7vw,5.2rem)}h2{font-size:clamp(2rem,4.5vw,3.2rem)}h3{font-size:1.6rem}
+p{max-width:62ch;margin:0 0 1em}a{color:inherit}
+:focus-visible{outline:2px solid var(--bois);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--os);padding:8px;z-index:99}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--os) 92%,transparent);backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;border-bottom:1px solid color-mix(in srgb,var(--taupe) 30%,transparent)}
+.logo{font:600 1.5rem var(--serif);letter-spacing:.14em;text-decoration:none;color:var(--noir)}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}nav a{text-decoration:none;font-size:.92rem;color:var(--txt)}nav a[aria-current=page]{border-bottom:1px solid var(--bois)}
+#burger{display:none;background:none;border:1px solid var(--taupe);color:var(--txt);padding:8px 14px;font:inherit;cursor:pointer}
+@media(max-width:860px){#burger{display:block}nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--os);padding:16px 5vw 24px;border-bottom:1px solid var(--taupe)}nav.open{display:block}nav ul{flex-direction:column;gap:14px}}
+.btn{display:inline-block;padding:14px 28px;border:1px solid var(--noir);background:var(--noir);color:var(--os);text-decoration:none;font:500 .95rem var(--sans);cursor:pointer;transition:background .3s,color .3s}
+.btn:hover{background:transparent;color:var(--noir)}.btn.alt{background:transparent;color:inherit}.btn.alt:hover{background:var(--noir);color:var(--os)}
+.hero .btn{margin:0 12px 12px 0}
+section{padding:clamp(56px,9vw,120px) 5vw}.wrap{max-width:1180px;margin:0 auto}
+.hero{min-height:88vh;display:flex;align-items:flex-end;background:linear-gradient(0deg,rgba(28,26,24,.62),rgba(28,26,24,.1)),linear-gradient(120deg,#6b4a33,#b58b5e 55%,#d9c8ad);color:#F7F4EE}
+.hero h1{color:#F7F4EE;max-width:14ch}.hero p{font-size:1.2rem;opacity:.92}.hero .btn.alt{color:#F7F4EE;border-color:#F7F4EE}.hero .btn.alt:hover{background:#F7F4EE;color:#1C1A18}.hero .btn:not(.alt){background:#F7F4EE;color:#1C1A18;border-color:#F7F4EE}
+.band{background:var(--sable)}
+.grid{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.ph{aspect-ratio:4/3;background:linear-gradient(135deg,var(--c1,#8a6a4d),var(--c2,#cdb79a));display:flex;align-items:flex-end;padding:14px;color:#F7F4EE;font-size:.8rem}
+.ph.tall{aspect-ratio:3/4}
+.card h3{margin:14px 0 6px}.card p{font-size:.95rem;color:var(--taupe)}
+.split{display:grid;gap:48px;grid-template-columns:1fr 1fr;align-items:center}@media(max-width:760px){.split{grid-template-columns:1fr}}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}.filters button{background:none;border:1px solid var(--taupe);color:var(--txt);padding:8px 18px;font:inherit;font-size:.9rem;cursor:pointer}.filters button[aria-pressed=true]{background:var(--noir);color:var(--os);border-color:var(--noir)}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:0}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:64px 1fr;gap:20px;padding:28px 0;border-top:1px solid color-mix(in srgb,var(--taupe) 40%,transparent)}
+ol.steps li:before{content:counter(s);font:500 2.6rem var(--serif);color:var(--bois)}
+ol.steps h3{margin:0 0 4px}ol.steps p{margin:0;color:var(--taupe)}
+form{display:grid;gap:18px;max-width:680px}label{display:grid;gap:6px;font-size:.92rem}
+input,select,textarea{font:inherit;padding:12px;border:1px solid var(--taupe);background:transparent;color:var(--txt);border-radius:0;width:100%}
+.hp{position:absolute;left:-9999px}.row{display:grid;gap:18px;grid-template-columns:1fr 1fr}@media(max-width:600px){.row{grid-template-columns:1fr}}
+#ok{display:none;border:1px solid var(--bois);padding:24px;max-width:680px}
+.todo{background:#fff6d8;color:#5a4a00;padding:2px 6px;font-size:.85em}
+footer{padding:48px 5vw;border-top:1px solid color-mix(in srgb,var(--taupe) 30%,transparent);font-size:.9rem;color:var(--taupe)}footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}footer a{margin-right:18px}
+.page{display:none}.page.on{display:block;animation:in .5s ease}@keyframes in{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.page.on{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header>
+<a class="logo" href="#accueil" aria-label="Ayla Home, accueil">AYLA HOME</a>
+<button id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Navigation principale"><ul>
+<li><a href="#realisations">Réalisations</a></li><li><a href="#prestations">Prestations</a></li><li><a href="#histoire">Notre histoire</a></li><li><a href="#accompagnement">Accompagnement</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</header>
+<main id="main">
+
+<div class="page" id="p-accueil">
+<section class="hero"><div class="wrap"><h1>Votre intérieur, imaginé à votre mesure.</h1><p>Des aménagements uniques, pensés autour de votre espace, de vos envies et de votre quotidien.</p><a class="btn" href="#realisations">Découvrir nos réalisations</a><a class="btn alt" href="#contact">Parlons de votre projet</a></div></section>
+<section><div class="wrap split"><div><h2>Une approche sur mesure, de A à Z</h2><p>Ayla Home conçoit des meubles et des aménagements adaptés à vos dimensions, à vos contraintes techniques et à votre façon de vivre. Rien n’est standard : chaque projet part de votre espace.</p><p>Vous gardez un seul interlocuteur, Ayla Home, du premier échange jusqu’à la livraison.</p></div><div class="ph tall" style="--c1:#5A3E2B;--c2:#B58B5E">Photographie à fournir</div></div></section>
+<section class="band"><div class="wrap"><h2>Nos domaines d’intervention</h2><div class="grid" id="home-cats"></div></div></section>
+<section><div class="wrap"><h2>Réalisations</h2><p>Les premières réalisations seront présentées ici dès que les photographies seront disponibles.</p><div class="grid"><div class="ph" style="--c1:#8B7D6F;--c2:#E6DCCB">Photographie à fournir</div><div class="ph" style="--c1:#5A3E2B;--c2:#B58B5E">Photographie à fournir</div><div class="ph" style="--c1:#B58B5E;--c2:#E6DCCB">Photographie à fournir</div></div><p style="margin-top:28px"><a class="btn alt" href="#realisations">Voir la galerie</a></p></div></section>
+<section class="band"><div class="wrap split"><div><h2>Pourquoi choisir le sur-mesure ?</h2><p>Un meuble sur mesure épouse vos murs, vos recoins et vos usages. Il optimise chaque centimètre, choisit les matériaux et les finitions que vous aimez, et s’intègre à votre intérieur au lieu de s’y adapter.</p></div><div class="ph" style="--c1:#8B7D6F;--c2:#D9C8AD">Photographie à fournir</div></div></section>
+<section><div class="wrap"><h2>Un accompagnement clair</h2><p>Six étapes, du premier échange à l’installation, pour que vous sachiez toujours où en est votre projet.</p><a class="btn alt" href="#accompagnement">Découvrir les étapes</a></div></section>
+<section class="band"><div class="wrap split"><div><h2>Une histoire de famille et de métier</h2><p>Ingénieur et chef de projet, notre fondateur a connu les chantiers de rénovation et d’autoconstruction. Le nom Ayla est un hommage à sa première fille.</p><a class="btn alt" href="#histoire">Lire notre histoire</a></div><div class="ph" style="--c1:#5A3E2B;--c2:#8B7D6F">Photographie à fournir</div></div></section>
+<section><div class="wrap"><h2>Un projet en tête ?</h2><p>Décrivez-nous votre espace et vos envies. Nous revenons vers vous pour en discuter.</p><a class="btn" href="#contact">Demander un devis</a></div></section>
+</div>
+
+<div class="page" id="p-realisations"><section><div class="wrap"><h1>Nos réalisations</h1><div class="filters" role="group" aria-label="Filtrer par catégorie" id="filters"></div><div class="grid" id="gallery"></div></div></section></div>
+
+<div class="page" id="p-prestations"><section><div class="wrap"><h1>Nos prestations</h1><p>Chaque pièce, chaque projet, entièrement personnalisé.</p><div id="services"></div></div></section></div>
+
+<div class="page" id="p-histoire"><section><div class="wrap split"><div><h1>Notre histoire</h1><p>Ayla Home est née de l’expérience d’un ingénieur et chef de projet, passé par des chantiers de rénovation immobilière et d’autoconstruction. Il y a appris les contraintes techniques, les matériaux et l’art d’optimiser un espace.</p><p>Il souhaite aujourd’hui partager ce savoir avec des particuliers qui cherchent un aménagement personnalisé, avec un accompagnement humain, sérieux et professionnel.</p><p>Le nom Ayla est un hommage à sa première fille.</p><p>La fabrication est confiée à un partenaire spécialisé en Turquie, Makro Mutfak. Ayla Home reste votre interlocuteur unique en France.</p></div><div class="ph tall" style="--c1:#5A3E2B;--c2:#B58B5E">Photographie à fournir</div></div></section></div>
+
+<div class="page" id="p-accompagnement"><section><div class="wrap"><h1>Notre accompagnement</h1><ol class="steps">
+<li><div><h3>Premier échange</h3><p>Nous faisons connaissance et vous présentez votre projet.</p></div></li>
+<li><div><h3>Compréhension du besoin</h3><p>Dimensions, contraintes, usages, goûts et inspirations.</p></div></li>
+<li><div><h3>Étude et conception</h3><p>Nous dessinons une proposition adaptée à votre espace.</p></div></li>
+<li><div><h3>Choix des matériaux et finitions</h3><p>Vous choisissez ensemble les matières et les teintes.</p></div></li>
+<li><div><h3>Organisation de la fabrication</h3><p>Nous coordonnons la fabrication avec notre partenaire.</p></div></li>
+<li><div><h3>Livraison et installation</h3><p>Selon le projet, nous organisons la livraison et la pose.</p></div></li></ol>
+<p style="margin-top:32px"><a class="btn" href="#contact">Démarrer mon projet</a></p></div></section></div>
+
+<div class="page" id="p-contact"><section><div class="wrap"><h1>Parlons de votre projet</h1><p>Plus vous nous en dites, mieux nous pouvons vous répondre. Vous pouvez aussi nous appeler au <a href="tel:+33661024985">06 61 02 49 85</a>.</p>
+<form id="f" novalidate>
+<div class="row"><label>Nom et prénom<input name="nom" required autocomplete="name"></label><label>Adresse e-mail<input name="email" type="email" required autocomplete="email"></label></div>
+<div class="row"><label>Téléphone<input name="tel" type="tel" autocomplete="tel"></label><label>Ville<input name="ville" autocomplete="address-level2"></label></div>
+<div class="row"><label>Type de projet<select name="type" id="type"></select></label><label>Dimensions approximatives<input name="dim" placeholder="Ex. mur de 3 m sur 2,5 m"></label></div>
+<label>Budget envisagé<input name="budget"></label>
+<label>Description du projet<textarea name="msg" rows="5" required></textarea></label>
+<label>Photos et inspirations<input type="file" name="files" accept="image/*" multiple></label>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p id="err" role="alert" style="color:#a33;margin:0"></p>
+<div><button class="btn" type="submit">Envoyer ma demande</button></div></form>
+<div id="ok" role="status" tabindex="-1"><h3>Merci, votre demande est bien envoyée.</h3><p>Nous revenons vers vous rapidement pour échanger sur votre projet.</p></div>
+<p style="margin-top:32px"><a class="btn alt" id="wa" href="#" rel="noopener">Écrire sur WhatsApp</a> <a class="btn alt" href="https://www.instagram.com/ayla_home_fr" rel="noopener" target="_blank">Instagram @ayla_home_fr</a></p></div></section></div>
+
+<div class="page" id="p-mentions"><section><div class="wrap"><h1>Mentions légales</h1><p>Éditeur : <span class="todo">raison sociale à compléter</span> – SIRET : <span class="todo">à compléter</span> – Adresse : <span class="todo">à compléter</span> – Contact : <span class="todo">à compléter</span> – Directeur de la publication : <span class="todo">à compléter</span></p><p>Hébergeur : <span class="todo">à compléter (ex. Vercel Inc.)</span></p></div></section></div>
+<div class="page" id="p-confidentialite"><section><div class="wrap"><h1>Politique de confidentialité</h1><p>Les données du formulaire (nom, e-mail, téléphone, ville, description du projet) servent uniquement à répondre à votre demande. Responsable du traitement : <span class="todo">à compléter</span>. Durée de conservation : <span class="todo">à compléter</span>. Vos droits d’accès, de rectification et de suppression s’exercent auprès de : <span class="todo">adresse à compléter</span>.</p></div></section></div>
+<div class="page" id="p-cookies"><section><div class="wrap"><h1>Gestion des cookies</h1><p>Ce site n’utilise aucun cookie de suivi. Si un outil de mesure d’audience est ajouté, un bandeau de consentement devra être mis en place : <span class="todo">à compléter</span>.</p></div></section></div>
+<div class="page" id="p-404"><section><div class="wrap"><h1>Page introuvable</h1><p>Cette page n’existe pas ou a été déplacée.</p><a class="btn" href="#accueil">Retour à l’accueil</a></div></section></div>
+</main>
+<footer><div class="wrap"><div><strong class="logo" style="font-size:1.1rem">AYLA HOME</strong><br>Mobilier et aménagements sur mesure, France.</div><div><a href="#mentions">Mentions légales</a><a href="#confidentialite">Confidentialité</a><a href="#cookies">Cookies</a></div></div></footer>
+
+<script>
+/* ===== CONTENU CENTRALISÉ : modifier ici textes, catégories et réalisations ===== */
+const SITE={whatsapp:"33661024985",
+categories:[
+{id:"cuisines",nom:"Cuisines",texte:"Des cuisines pensées pour cuisiner, recevoir et durer, agencées selon votre pièce.",c:["#5A3E2B","#B58B5E"]},
+{id:"dressings",nom:"Dressings",texte:"Des rangements sur mesure qui exploitent chaque recoin.",c:["#8B7D6F","#E6DCCB"]},
+{id:"bibliotheques",nom:"Bibliothèques",texte:"Des bibliothèques intégrées, du sol au plafond ou en îlot.",c:["#B58B5E","#E6DCCB"]},
+{id:"meubles-tv",nom:"Meubles TV",texte:"Des meubles TV qui allient rangement et lignes épurées.",c:["#5A3E2B","#8B7D6F"]},
+{id:"chambres",nom:"Chambres",texte:"Têtes de lit, commodes et rangements pour une chambre apaisée.",c:["#8B7D6F","#D9C8AD"]},
+{id:"rangements",nom:"Rangements",texte:"Placards, entrées, buanderies : l’ordre au quotidien.",c:["#B58B5E","#8B7D6F"]},
+{id:"autres",nom:"Autres aménagements",texte:"Salons et mobilier personnalisé pour toutes les pièces.",c:["#5A3E2B","#D9C8AD"]}],
+/* Pour ajouter une réalisation : {titre,categorie:"cuisines",description,materiaux,photos:["images/xxx.jpg"]} */
+realisations:[]};
+const $=s=>document.querySelector(s),H=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cats=SITE.categories;
+$("#home-cats").innerHTML=cats.map(c=>`<a class="card" href="#prestations" style="text-decoration:none"><div class="ph" style="--c1:${c.c[0]};--c2:${c.c[1]}">Photographie à fournir</div><h3>${H(c.nom)}</h3><p>${H(c.texte)}</p></a>`).join("");
+$("#services").innerHTML=cats.map((c,i)=>`<div class="split" style="margin:56px 0"><div class="ph" style="--c1:${c.c[0]};--c2:${c.c[1]};${i%2?'order:2':''}">Photographie à fournir</div><div><h2>${H(c.nom)}</h2><p>${H(c.texte)}</p><a class="btn alt" href="#contact" data-type="${c.id}">Demander ce projet</a></div></div>`).join("");
+$("#type").innerHTML=cats.map(c=>`<option value="${H(c.nom)}">${H(c.nom)}</option>`).join("");
+let cur="all";
+function gallery(){const list=SITE.realisations.filter(r=>cur==="all"||r.categorie===cur);
+$("#gallery").innerHTML=list.length?list.map(r=>`<article class="card"><div class="ph" style="${r.photos&&r.photos[0]?`background:url('${H(r.photos[0])}') center/cover`:''}" role="img" aria-label="${H(r.titre)}"></div><h3>${H(r.titre)}</h3><p>${H(r.description||"")}</p><p>${H(r.materiaux||"")}</p></article>`).join(""):`<p>Les réalisations de cette catégorie arrivent bientôt. <a href="#contact">Parlons de votre projet.</a></p>`}
+$("#filters").innerHTML=[{id:"all",nom:"Toutes"},...cats].map(c=>`<button aria-pressed="${c.id==="all"}" data-c="${c.id}">${H(c.nom)}</button>`).join("");
+$("#filters").onclick=e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.c;[...$("#filters").children].forEach(x=>x.setAttribute("aria-pressed",x===b));gallery()};gallery();
+/* routeur */
+const pages=["accueil","realisations","prestations","histoire","accompagnement","contact","mentions","confidentialite","cookies"];
+function route(){let h=location.hash.slice(1)||"accueil";if(!pages.includes(h))h="404";
+document.querySelectorAll(".page").forEach(p=>p.classList.toggle("on",p.id==="p-"+h));
+document.querySelectorAll("nav a").forEach(a=>a.toggleAttribute("aria-current",a.getAttribute("href")==="#"+h)||a.removeAttribute("aria-current"));
+document.querySelectorAll("nav a").forEach(a=>{if(a.getAttribute("href")==="#"+h)a.setAttribute("aria-current","page")});
+$("#nav").classList.remove("open");$("#burger").setAttribute("aria-expanded","false");window.scrollTo(0,0);
+document.title=h==="accueil"?"Ayla Home – Mobilier et aménagements intérieurs sur mesure":"Ayla Home – "+(h==="404"?"Page introuvable":h.charAt(0).toUpperCase()+h.slice(1))}
+addEventListener("hashchange",route);route();
+$("#burger").onclick=()=>{const o=$("#nav").classList.toggle("open");$("#burger").setAttribute("aria-expanded",o)};
+document.addEventListener("click",e=>{const a=e.target.closest("[data-type]");if(a){const c=cats.find(x=>x.id===a.dataset.type);if(c)$("#type").value=c.nom}});
+/* WhatsApp */
+$("#wa").href=SITE.whatsapp?"https://wa.me/"+SITE.whatsapp+"?text="+encodeURIComponent("Bonjour Ayla Home, j’aimerais parler de mon projet."):"#contact";
+/* formulaire : anti-spam (champ piège + délai minimal) ; envoi à brancher */
+const t0=Date.now();
+$("#f").onsubmit=async e=>{e.preventDefault();const f=e.target,d=new FormData(f),err=$("#err");err.textContent="";
+if(d.get("website")||Date.now()-t0<3000)return;
+if(!d.get("nom").trim()||!/^\S+@\S+\.\S+$/.test(d.get("email"))||!d.get("msg").trim()){err.textContent="Merci d’indiquer votre nom, une adresse e-mail valide et la description de votre projet.";return}
+try{const r=await fetch("/api/contact",{method:"POST",body:d});if(!r.ok)throw 0}catch(_){/* TODO : brancher /api/contact (Formspree, Resend…) */}
+f.style.display="none";const ok=$("#ok");ok.style.display="block";ok.focus()};
+</script>
+</body>
+</html>
